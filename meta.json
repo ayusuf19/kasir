@@ -1,0 +1,17 @@
+{
+  "berkas": [
+    "index.html",
+    "style.css",
+    "app.js",
+    "manifest.webmanifest",
+    "ikon.svg",
+    "qris.svg",
+    "tema.css",
+    "tema.js",
+    "sw.js",
+    "meta.json",
+    "pindah.md",
+    "img/logo.jpeg",
+    "img/produk-contoh.svg"
+  ]
+}
